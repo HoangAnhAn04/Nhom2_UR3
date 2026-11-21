@@ -3,6 +3,11 @@ Mỗi kịch bản = danh sách "khung" theo thứ tự; bridge chỉ sang khung
 Đây là cảnh thử được quản lý theo kịch bản, KHÔNG phải kết quả AI thật - ghi rõ trong báo cáo.
 """
 
+def between(cfg, a=1, b=2):
+    rects = {int(k): v for k, v in cfg["tray"]["slots"].items()}
+    ra, rb = rects[a], rects[b]
+    cx, cy = (ra[2] + rb[0]) / 2, (ra[1] + ra[3]) / 2
+    return {"cls": "A", "box": [cx-30, cy-30, cx+30, cy+30], "conf": 0.95}
 
 def make_at(cfg):
     rects = {int(k): v for k, v in cfg["tray"]["slots"].items()}
@@ -35,5 +40,5 @@ def build(cfg):
         # Ca 4b: bị che/conf thấp ở ô 1 -> status 2
         "occluded": [[at("B", 3), at("A", 1, conf=0.30)]],
         # Ca bất thường: vật nằm giữa hai ô
-        "between_slots": [[at("B", 3), at("A", 1, dx=160)]],
+        "between_slots": [[at("B", 3), between(cfg)]],
     }
