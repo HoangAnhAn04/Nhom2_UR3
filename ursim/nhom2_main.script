@@ -20,117 +20,117 @@ def nhom2_main():
   set_payload(0.67)
   set_safety_mode_transition_hardness(1)
   def Lay_A():
-    $ 83 "Lay_A" "noBreak"
-    $ 84 "MoveJ"
-    $ 85 "Cap_A_Approach" "breakAfter"
+    $ 86 "Lay_A" "noBreak"
+    $ 87 "MoveJ"
+    $ 88 "Cap_A_Approach" "breakAfter"
     movej(get_inverse_kin(p[-.240000000075, -.300000030108, .119999985740, -3.141185396902, .000000289128, -.000000254787], qnear=[0.5994493365287781, -1.2191832701312464, 1.597288966178894, -1.948672119771139, -1.5711324850665491, 2.170245885848999]), a=1.3962634015954636, v=1.0471975511965976)
-    $ 86 "MoveL"
-    $ 87 "Cap_A" "breakAfter"
+    $ 89 "MoveL"
+    $ 90 "Cap_A" "breakAfter"
     movel(p[-.240000142208, -.299999960151, .019999977077, -3.141185343642, .000000448036, -.000000006339], a=1.2, v=0.25)
-    $ 88 "Set Kep_gap=On"
+    $ 91 "Set Kep_gap=On"
     set_standard_digital_out(0, True)
-    $ 89 "Wait: 0.5"
+    $ 92 "Wait: 0.5"
     sleep(0.5)
-    $ 90 "MoveL"
-    $ 91 "Cap_A_Approach" "breakAfter"
+    $ 93 "MoveL"
+    $ 94 "Cap_A_Approach" "breakAfter"
     movel(p[-.240000000075, -.300000030108, .119999985740, -3.141185396902, .000000289128, -.000000254787], a=1.2, v=0.25)
   end
   def Lay_B():
-    $ 92 "Lay_B" "noBreak"
-    $ 93 "MoveJ"
-    $ 94 "Cap_B_Approach" "breakAfter"
+    $ 95 "Lay_B" "noBreak"
+    $ 96 "MoveJ"
+    $ 97 "Cap_B_Approach" "breakAfter"
     movej(get_inverse_kin(p[-.300000005818, -.300000047026, .119999949539, -3.141185420952, .000000200178, -.000000311390], qnear=[0.5175471305847168, -1.056652847920553, 1.3523004055023193, -1.8662422339068812, -1.5711501280414026, 2.088343620300293]), a=1.3962634015954636, v=1.0471975511965976)
-    $ 95 "MoveL"
-    $ 96 "Cap_B" "breakAfter"
+    $ 98 "MoveL"
+    $ 99 "Cap_B" "breakAfter"
     movel(p[-.299999932252, -.299999933326, .019999971367, -3.141185141481, .000000436679, -.000000197499], a=1.2, v=0.25)
-    $ 97 "Set Kep_gap=On"
+    $ 100 "Set Kep_gap=On"
     set_standard_digital_out(0, True)
-    $ 98 "Wait: 0.5"
+    $ 101 "Wait: 0.5"
     sleep(0.5)
-    $ 99 "MoveL"
-    $ 100 "Cap_B_Approach" "breakAfter"
+    $ 102 "MoveL"
+    $ 103 "Cap_B_Approach" "breakAfter"
     movel(p[-.300000005818, -.300000047026, .119999949539, -3.141185420952, .000000200178, -.000000311390], a=1.2, v=0.25)
   end
   def Lay_C():
-    $ 101 "Lay_C" "noBreak"
-    $ 102 "MoveJ"
-    $ 103 "Cap_C_Approach" "breakAfter"
+    $ 104 "Lay_C" "noBreak"
+    $ 105 "MoveJ"
+    $ 106 "Cap_C_Approach" "breakAfter"
     movej(get_inverse_kin(p[-.359999988174, -.299999978367, .119999963382, -3.141185308394, .000000345322, -.000000359250], qnear=[0.45277729630470276, -0.8587592283831995, 1.020950198173523, -1.7328088919269007, -1.571162525807516, 2.023573875427246]), a=1.3962634015954636, v=1.0471975511965976)
-    $ 104 "MoveL"
-    $ 105 "Cap_C" "breakAfter"
+    $ 107 "MoveL"
+    $ 108 "Cap_C" "breakAfter"
     movel(p[-.359999967381, -.299999846576, .019999944478, -3.141184895160, .000000430435, -.000000509059], a=1.2, v=0.25)
-    $ 106 "Set Kep_gap=On"
+    $ 109 "Set Kep_gap=On"
     set_standard_digital_out(0, True)
-    $ 107 "Wait: 0.5"
+    $ 110 "Wait: 0.5"
     sleep(0.5)
-    $ 108 "MoveL"
-    $ 109 "Cap_C_Approach" "breakAfter"
+    $ 111 "MoveL"
+    $ 112 "Cap_C_Approach" "breakAfter"
     movel(p[-.359999988174, -.299999978367, .119999963382, -3.141185308394, .000000345322, -.000000359250], a=1.2, v=0.25)
   end
   def Dat_VaoO():
-    $ 110 "Dat_VaoO" "noBreak"
-    $ 111 "If slot == 1"
+    $ 113 "Dat_VaoO" "noBreak"
+    $ 114 "If slot == 1"
     if (slot == 1):
-      $ 112 "MoveJ"
-      $ 113 "O1_Approach" "breakAfter"
+      $ 115 "MoveJ"
+      $ 116 "O1_Approach" "breakAfter"
       movej(get_inverse_kin(p[-.330000029254, -.120000004130, .120000016762, -3.141185335918, .000000402369, .000000013055], qnear=[0.02330961264669895, -1.3514068762408655, 1.7757976055145264, -1.9951775709735315, -1.5712035338031214, 1.5941061973571777]), a=1.3962634015954636, v=1.0471975511965976)
-      $ 114 "MoveL"
-      $ 115 "O1" "breakAfter"
+      $ 117 "MoveL"
+      $ 118 "O1" "breakAfter"
       movel(p[-.330000063529, -.120000052897, .020000047096, -3.141185101559, .000000429085, -.000000070979], a=1.2, v=0.25)
-      $ 116 "Set Kep_gap=Off"
+      $ 119 "Set Kep_gap=Off"
       set_standard_digital_out(0, False)
-      $ 117 "Wait: 0.5"
+      $ 120 "Wait: 0.5"
       sleep(0.5)
-      $ 118 "MoveL"
-      $ 119 "O1_Approach" "breakAfter"
+      $ 121 "MoveL"
+      $ 122 "O1_Approach" "breakAfter"
       movel(p[-.330000029254, -.120000004130, .120000016762, -3.141185335918, .000000402369, .000000013055], a=1.2, v=0.25)
     else:
-      $ 120 "ElseIf slot == 2"
+      $ 123 "ElseIf slot == 2"
       if (slot == 2):
-        $ 121 "MoveJ"
-        $ 122 "O2_Approach" "breakAfter"
+        $ 124 "MoveJ"
+        $ 125 "O2_Approach" "breakAfter"
         movej(get_inverse_kin(p[-.270000013774, -.119999994534, .120000090380, -3.141185287082, .000000313995, .000000295417], qnear=[0.028431853279471397, -1.58575946489443, 2.0402705669403076, -2.0252960363971155, -1.5712035338031214, 1.5992283821105957]), a=1.3962634015954636, v=1.0471975511965976)
-        $ 123 "MoveL"
-        $ 124 "O2" "breakAfter"
+        $ 126 "MoveL"
+        $ 127 "O2" "breakAfter"
         movel(p[-.270000017482, -.120000096604, .020000071309, -3.141185210778, .000000427598, .000000061831], a=1.2, v=0.25)
-        $ 125 "Set Kep_gap=Off"
+        $ 128 "Set Kep_gap=Off"
         set_standard_digital_out(0, False)
-        $ 126 "Wait: 0.5"
+        $ 129 "Wait: 0.5"
         sleep(0.5)
-        $ 127 "MoveL"
-        $ 128 "O2_Approach" "breakAfter"
+        $ 130 "MoveL"
+        $ 131 "O2_Approach" "breakAfter"
         movel(p[-.270000013774, -.119999994534, .120000090380, -3.141185287082, .000000313995, .000000295417], a=1.2, v=0.25)
       else:
-        $ 129 "ElseIf slot == 3"
+        $ 132 "ElseIf slot == 3"
         if (slot == 3):
-          $ 130 "MoveJ"
-          $ 131 "O3_Approach" "breakAfter"
+          $ 133 "MoveJ"
+          $ 134 "O3_Approach" "breakAfter"
           movej(get_inverse_kin(p[-.329999967455, -.179999997356, .120000116604, -3.141185297898, .000000348364, .000000191411], qnear=[0.19602684676647186, -1.2523005644427698, 1.643894076347351, -1.9623106161700647, -1.5711959044085901, 1.766823410987854]), a=1.3962634015954636, v=1.0471975511965976)
-          $ 132 "MoveL"
-          $ 133 "O3" "breakAfter"
+          $ 135 "MoveL"
+          $ 136 "O3" "breakAfter"
           movel(p[-.330000032909, -.180000028127, .020000147990, -3.141185512542, .000000427664, .000000397905], a=1.2, v=0.25)
-          $ 134 "Set Kep_gap=Off"
+          $ 137 "Set Kep_gap=Off"
           set_standard_digital_out(0, False)
-          $ 135 "Wait: 0.5"
+          $ 138 "Wait: 0.5"
           sleep(0.5)
-          $ 136 "MoveL"
-          $ 137 "O3_Approach" "breakAfter"
+          $ 139 "MoveL"
+          $ 140 "O3_Approach" "breakAfter"
           movel(p[-.329999967455, -.179999997356, .120000116604, -3.141185297898, .000000348364, .000000191411], a=1.2, v=0.25)
         else:
-          $ 138 "ElseIf slot == 4"
+          $ 141 "ElseIf slot == 4"
           if (slot == 4):
-            $ 139 "MoveJ"
-            $ 140 "O4_Approach" "breakAfter"
+            $ 142 "MoveJ"
+            $ 143 "O4_Approach" "breakAfter"
             movej(get_inverse_kin(p[-.269999982803, -.179999989930, .120000055811, -3.141185221927, .000000250097, -.000000149347], qnear=[0.234694704413414, -1.4605091253863733, 1.9074137210845947, -2.0176060835467737, -1.5711925665484827, 1.8054912090301514]), a=1.3962634015954636, v=1.0471975511965976)
-            $ 141 "MoveL"
-            $ 142 "O4" "breakAfter"
+            $ 144 "MoveL"
+            $ 145 "O4" "breakAfter"
             movel(p[-.270000027232, -.180000166791, .020000258036, -3.141185932737, .000000056391, .000000935830], a=1.2, v=0.25)
-            $ 143 "Set Kep_gap=Off"
+            $ 146 "Set Kep_gap=Off"
             set_standard_digital_out(0, False)
-            $ 144 "Wait: 0.5"
+            $ 147 "Wait: 0.5"
             sleep(0.5)
-            $ 145 "MoveL"
-            $ 146 "O4_Approach" "breakAfter"
+            $ 148 "MoveL"
+            $ 149 "O4_Approach" "breakAfter"
             movel(p[-.269999982803, -.179999989930, .120000055811, -3.141185221927, .000000250097, -.000000149347], a=1.2, v=0.25)
           end
         end
@@ -187,131 +187,137 @@ def nhom2_main():
   global cid=0
   $ 26 "r≔[0,0,0,0,0,0,0,0,0]"
   global r=[0,0,0,0,0,0,0,0,0]
-  $ 27 "Loop chay == True"
+  $ 27 "Popup: Xac nhan khay thuc te dung roi, bridge dang chay"
+  popup("Xac nhan khay thuc te dung roi, bridge dang chay", "Message", False, False, blocking=True)
+  $ 28 "socket_send_line('RESET,0', 'py')"
+  socket_send_line("RESET,0", "py")
+  $ 29 "r = socket_read_ascii_float(8, 'py', 5)"
+  r = socket_read_ascii_float(8, "py", 5)
+  $ 30 "Loop chay == True"
   while (chay == True):
-    $ 28 "cid≔cid + 1"
+    $ 31 "cid≔cid + 1"
     global cid=cid + 1
-    $ 29 "ok≔False"
+    $ 32 "ok≔False"
     global ok=False
-    $ 30 "socket_send_line(str_cat('GET,', to_str(cid)), 'py')"
+    $ 33 "socket_send_line(str_cat('GET,', to_str(cid)), 'py')"
     socket_send_line(str_cat("GET,", to_str(cid)), "py")
-    $ 31 "r = socket_read_ascii_float(8, 'py', 5)"
+    $ 34 "r = socket_read_ascii_float(8, 'py', 5)"
     r = socket_read_ascii_float(8, "py", 5)
-    $ 32 "n_read = r[0]"
+    $ 35 "n_read = r[0]"
     n_read = r[0]
-    $ 33 "If n_read == 8"
+    $ 36 "If n_read == 8"
     if (n_read == 8):
-      $ 34 "rid = r[1]"
+      $ 37 "rid = r[1]"
       rid = r[1]
-      $ 35 "If rid == cid"
+      $ 38 "If rid == cid"
       if (rid == cid):
-        $ 36 "st = r[2]"
+        $ 39 "st = r[2]"
         st = r[2]
-        $ 37 "cls = r[3]"
+        $ 40 "cls = r[3]"
         cls = r[3]
-        $ 38 "conf = r[7]"
+        $ 41 "conf = r[7]"
         conf = r[7]
-        $ 39 "slot = r[8]"
+        $ 42 "slot = r[8]"
         slot = r[8]
-        $ 40 "ok≔True"
+        $ 43 "ok≔True"
         global ok=True
       end
     end
-    $ 41 "If ok == False"
+    $ 44 "If ok == False"
     if (ok == False):
-      $ 42 "Set Bao_loi=On"
+      $ 45 "Set Bao_loi=On"
       set_standard_digital_out(1, True)
-      $ 43 "n_loi≔n_loi + 1"
+      $ 46 "n_loi≔n_loi + 1"
       global n_loi=n_loi + 1
-      $ 44 "socket_close('py')"
+      $ 47 "socket_close('py')"
       socket_close("py")
-      $ 45 "Wait: 1.0"
+      $ 48 "Wait: 1.0"
       sleep(1.0)
-      $ 46 "okk = socket_open(ip, 5000, 'py')"
+      $ 49 "okk = socket_open(ip, 5000, 'py')"
       okk = socket_open(ip, 5000, "py")
-      $ 47 "retries≔retries + 1"
+      $ 50 "retries≔retries + 1"
       global retries=retries + 1
-      $ 48 "If retries >= 5"
+      $ 51 "If retries >= 5"
       if (retries >= 5):
-        $ 49 "Set Bao_loi=On"
+        $ 52 "Set Bao_loi=On"
         set_standard_digital_out(1, True)
-        $ 50 "Popup: Mat ket noi, kiem tra bridge"
+        $ 53 "Popup: Mat ket noi, kiem tra bridge"
         popup("Mat ket noi, kiem tra bridge", "Message", False, False, blocking=True)
-        $ 51 "chay≔ False "
+        $ 54 "chay≔ False "
         global chay=  False  
       end
     else:
-      $ 52 "ElseIf st == 1 and conf >= 0.5 and ((cls==1 and (slot==1 or slot==2)) or (cls==2 and slot==3) or (cls==3 and slot==4))"
+      $ 55 "ElseIf st == 1 and conf >= 0.5 and ((cls==1 and (slot==1 or slot==2)) or (cls==2 and slot==3) or (cls==3 and slot==4))"
       if (st == 1 and conf >= 0.5 and ((cls==1 and (slot==1 or slot==2)) or (cls==2 and slot==3) or (cls==3 and slot==4))):
-        $ 53 "Set Bao_loi=Off"
+        $ 56 "Set Bao_loi=Off"
         set_standard_digital_out(1, False)
-        $ 54 "retries≔0"
+        $ 57 "retries≔0"
         global retries=0
-        $ 55 "If cls == 1"
+        $ 58 "If cls == 1"
         if (cls == 1):
-          $ 56 "Call Lay_A"
+          $ 59 "Call Lay_A"
           Lay_A()
         else:
-          $ 57 "ElseIf cls == 2"
+          $ 60 "ElseIf cls == 2"
           if (cls == 2):
-            $ 58 "Call Lay_B"
+            $ 61 "Call Lay_B"
             Lay_B()
           else:
-            $ 59 "ElseIf cls == 3"
+            $ 62 "ElseIf cls == 3"
             if (cls == 3):
-              $ 60 "Call Lay_C"
+              $ 63 "Call Lay_C"
               Lay_C()
             end
           end
         end
-        $ 61 "Call Dat_VaoO"
+        $ 64 "Call Dat_VaoO"
         Dat_VaoO()
-        $ 62 "socket_send_line(str_cat('DONE,', to_str(cid)), 'py')"
+        $ 65 "socket_send_line(str_cat('DONE,', to_str(cid)), 'py')"
         socket_send_line(str_cat("DONE,", to_str(cid)), "py")
-        $ 63 "n_dat≔n_dat + 1"
+        $ 66 "n_dat≔n_dat + 1"
         global n_dat=n_dat + 1
-        $ 64 "Set Xung=On"
+        $ 67 "Set Xung=On"
         set_standard_digital_out(2, True)
-        $ 65 "Wait: 0.2"
+        $ 68 "Wait: 0.2"
         sleep(0.2)
-        $ 66 "Set Xung=Off"
+        $ 69 "Set Xung=Off"
         set_standard_digital_out(2, False)
       else:
-        $ 67 "ElseIf st == 3"
+        $ 70 "ElseIf st == 3"
         if (st == 3):
-          $ 68 "Set Bao_loi=Off"
+          $ 71 "Set Bao_loi=Off"
           set_standard_digital_out(1, False)
-          $ 69 "socket_send_line(str_cat('DONE,', to_str(cid)), 'py')"
+          $ 72 "socket_send_line(str_cat('DONE,', to_str(cid)), 'py')"
           socket_send_line(str_cat("DONE,", to_str(cid)), "py")
-          $ 70 "n_khay_xong≔n_khay_xong + 1"
+          $ 73 "n_khay_xong≔n_khay_xong + 1"
           global n_khay_xong=n_khay_xong + 1
-          $ 71 "chay≔False"
+          $ 74 "chay≔False"
           global chay=False
         else:
-          $ 72 "Else" "noBreak"
-          $ 73 "n_cho≔n_cho + 1"
+          $ 75 "Else" "noBreak"
+          $ 76 "n_cho≔n_cho + 1"
           global n_cho=n_cho + 1
-          $ 74 "retries≔retries + 1"
+          $ 77 "retries≔retries + 1"
           global retries=retries + 1
-          $ 75 "Wait: 0.5"
+          $ 78 "Wait: 0.5"
           sleep(0.5)
-          $ 76 "If retries >= 3"
+          $ 79 "If retries >= 3"
           if (retries >= 3):
-            $ 77 "Set Bao_loi=On"
+            $ 80 "Set Bao_loi=On"
             set_standard_digital_out(1, True)
-            $ 78 "Popup: Can nguoi van hanh kiem tra"
+            $ 81 "Popup: Can nguoi van hanh kiem tra"
             popup("Can nguoi van hanh kiem tra", "Message", False, False, blocking=True)
-            $ 79 "chay≔ False "
+            $ 82 "chay≔ False "
             global chay=  False  
           end
         end
       end
     end
   end
-  $ 80 "msg = str_cat('n_dat=', str_cat(to_str(n_dat), str_cat('  n_khay_xong=', str_cat(to_str(n_khay_xong), str_cat('  n_cho=', str_cat(to_str(n_cho), str_cat('  n_loi=', to_str(n_loi))))))))"
+  $ 83 "msg = str_cat('n_dat=', str_cat(to_str(n_dat), str_cat('  n_khay_xong=', str_cat(to_str(n_khay_xong), str_cat('  n_cho=', str_cat(to_str(n_cho), str_cat('  n_loi=', to_str(n_loi))))))))"
   msg = str_cat("n_dat=", str_cat(to_str(n_dat), str_cat("  n_khay_xong=", str_cat(to_str(n_khay_xong), str_cat("  n_cho=", str_cat(to_str(n_cho), str_cat("  n_loi=", to_str(n_loi))))))))
-  $ 81 "Popup"
+  $ 84 "Popup"
   popup(str_cat("",msg), "Message", False, False, blocking=True)
-  $ 82 "socket_close('py')"
+  $ 85 "socket_close('py')"
   socket_close("py")
 end
