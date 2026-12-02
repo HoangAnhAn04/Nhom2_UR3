@@ -25,6 +25,9 @@
      Popup: okk
      cid≔0
      r≔[0,0,0,0,0,0,0,0,0]
+     Popup: Xac nhan khay thuc te dung roi, bridge dang chay
+     socket_send_line("RESET,0", "py")
+     r = socket_read_ascii_float(8, "py", 5)
      Loop chay == True
        cid≔cid + 1
        ok≔False
